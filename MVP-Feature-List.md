@@ -7,4 +7,4 @@
 ## 3. Matches
 * Logged-in users can create, view, edit, and delete the matches within the matches they were a part of.
 ## 4. Cards
-* Logged-in or logged-out users can view cards of specified decks.
+* Logged-in or logged-out users can view cards of a specified deck.
