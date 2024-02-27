@@ -44,4 +44,29 @@
     * When I'm on the /events, /events/:eventId, or users/:userId/events pages:
         * I can click "Edit" to make permanent changes to Events I've been a part of.
             * So that I can fix any errors I make in my Events.
+### Deleting Events
+* As a logged in user, I want to be able to delete my events by clicking a Delete button associated with the Event.
+    * When I'm on the /events, /events/:eventId, or users/:userId/events pages:
+        * I can click "Delete" to delete an Event I've been a part of.
+            * So that I can remove Events that are redundant or extraneous.
 ## Matches
+### Creating Matches
+* As a logged in user, I want to be able to create new Matches.
+    * When I'm on the /events/:eventId/matches/new page:
+        * I can fill out the New Match form and submit a new Match.
+            * So that I can submit match information and track my performance.
+### Viewing Matches
+* As a logged in user, I want to be able to view a selection of the matches that I've been a part of.
+    * When I'm on the /events/:eventId/matches page:
+        * I can view the matches I've competed in.
+            * So that I can the details of a particular match I've competed in.
+### Updating Matches
+* As a logged in user, I want to be able to edit my Matches by clicking an Edit button associated with the Match.
+    * When I'm on the events/:eventId/matches or /matches/:matchId pages:
+        * I can click "Edit" to make permanent changes to Matches I've been a part of.
+            * So that I can fix any errors I make in my Matches.
+### Deleting Matches
+* As a logged in user, I want to be able to delete my Matches by clicking an Delete button associated with the Match.
+    * When I'm on the events/:eventId/matches or /matches/:matchId pages:
+        * I can click "Delete" to remove Matches I've been a part of.
+            * So that I can remove redundant or extraneous Matches.
