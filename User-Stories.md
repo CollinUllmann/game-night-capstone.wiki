@@ -30,18 +30,18 @@
             * So that I can easily log out to keep my information secure.
 ## Events
 ### Create Events
-    * As a logged in user, I want to be able to create new Events.
-        * When I'm on the /events/new page:
-            * I can fill out the New Event form and submit a new Event.
-                * So that I can submit matches and track my performance.
+* As a logged in user, I want to be able to create new Events.
+    * When I'm on the /events/new page:
+        * I can fill out the New Event form and submit a new Event.
+            * So that I can submit matches and track my performance.
 ### Viewing Events
-    * As a logged in user, I want to be able to view a selection of the events that I've been a part of.
-        * When I'm on the /events page:
-            * I can view the events I've competed in.
-                * So that I can select a particular event and view the matches related to it.
+* As a logged in user, I want to be able to view a selection of the events that I've been a part of.
+    * When I'm on the /events page:
+        * I can view the events I've competed in.
+            * So that I can select a particular event and view the matches related to it.
 ### Updating Events
-    * As a logged in user, I want to be able to edit my events by clicking an Edit button associated with the Event.
-        * When I'm on the /events, /events/:eventId, or users/:userId/events pages:
-            * I can click "Edit" to make permanent changes to Events I've been a part of.
-                * So that I can fix any errors I make in my Events.
+* As a logged in user, I want to be able to edit my events by clicking an Edit button associated with the Event.
+    * When I'm on the /events, /events/:eventId, or users/:userId/events pages:
+        * I can click "Edit" to make permanent changes to Events I've been a part of.
+            * So that I can fix any errors I make in my Events.
 ## Matches
