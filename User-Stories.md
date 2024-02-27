@@ -70,3 +70,23 @@
     * When I'm on the events/:eventId/matches or /matches/:matchId pages:
         * I can click "Delete" to remove Matches I've been a part of.
             * So that I can remove redundant or extraneous Matches.
+## Decks
+### Creating Decks
+* As a logged in user, I want to be able to create decks.
+    * When I'm on the decks/new page:
+        * I can fill out the deck form and submit a new Deck.
+            * So that I can track its performance through the matches it competes in.
+### Viewing Decks
+* As a logged in or logged out user, I want to be able to view specific Decks.
+    * When I'm on the /decks/:deckId page:
+        * I can view the content of the Deck and its related performance data
+### Updating Decks
+* As a logged in user, I want to be able to edit my decks by clicking an Edit button associated with the Deck.
+    * When I'm on the /decks/:deckId page:
+        * I can click "Edit" to make permanent changes to Decks I have posted.
+            * So that I can keep my decks up to date as I change them in the physical world.
+### Deleting Decks
+* As a logged in user, I want to be able to delete my decks by clicking a Delete button associated with the Deck.
+    * When I'm on the /decks/:deckId page:
+        * I can click "Delete" to remove the Deck I have posted.
+            * So that I can remove the decks that I have deconstructed in the physical world.
