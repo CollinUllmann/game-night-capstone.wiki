@@ -1,3 +1,3 @@
 # MVP's Feature List
-## Decks
+## 1. Decks
     * Logged-in users can create, view, edit, and delete their decks.
