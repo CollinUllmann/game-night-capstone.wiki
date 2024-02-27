@@ -90,3 +90,7 @@
     * When I'm on the /decks/:deckId page:
         * I can click "Delete" to remove the Deck I have posted.
             * So that I can remove the decks that I have deconstructed in the physical world.
+## Cards
+* As a logged in or logged out user, I want to be able to view cards in a specific deck.
+    * When I'm on the /decks/:deckId page:
+        * I can view the card images by hovering over them in the decklist container, as well as see deck stats based on the cards that make it up.
