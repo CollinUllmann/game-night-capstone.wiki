@@ -31,33 +31,33 @@
 ## Events
 ### Create Events
 * As a logged in user, I want to be able to create new Events.
-    * When I'm on the /events/new page:
+    * When I'm on the /users/:userId or /events/:eventId pages:
         * I can fill out the New Event form and submit a new Event.
             * So that I can submit matches and track my performance.
 ### Viewing Events
 * As a logged in user, I want to be able to view a selection of the events that I've been a part of.
-    * When I'm on the /events page:
+    * When I'm on the /users/:userId or /events/:eventId pages:
         * I can view the events I've competed in.
             * So that I can select a particular event and view the matches related to it.
 ### Updating Events
 * As a logged in user, I want to be able to edit my events by clicking an Edit button associated with the Event.
-    * When I'm on the /events, /events/:eventId, or users/:userId/events pages:
+    * When I'm on the /events/:eventId page:
         * I can click "Edit" to make permanent changes to Events I've been a part of.
             * So that I can fix any errors I make in my Events.
 ### Deleting Events
 * As a logged in user, I want to be able to delete my events by clicking a Delete button associated with the Event.
-    * When I'm on the /events, /events/:eventId, or users/:userId/events pages:
+    * When I'm on the /events/:eventId page:
         * I can click "Delete" to delete an Event I've been a part of.
             * So that I can remove Events that are redundant or extraneous.
 ## Matches
 ### Creating Matches
 * As a logged in user, I want to be able to create new Matches.
-    * When I'm on the /events/:eventId/matches/new page:
+    * When I'm on the /events/:eventId page:
         * I can fill out the New Match form and submit a new Match.
             * So that I can submit match information and track my performance.
 ### Viewing Matches
 * As a logged in user, I want to be able to view a selection of the matches that I've been a part of.
-    * When I'm on the /events/:eventId/matches page:
+    * When I'm on the /events/:eventId or /matches/:matchId pages:
         * I can view the matches I've competed in.
             * So that I can the details of a particular match I've competed in.
 ### Updating Matches
@@ -67,13 +67,13 @@
             * So that I can fix any errors I make in my Matches.
 ### Deleting Matches
 * As a logged in user, I want to be able to delete my Matches by clicking an Delete button associated with the Match.
-    * When I'm on the events/:eventId/matches or /matches/:matchId pages:
+    * When I'm on the events/:eventId or /matches/:matchId pages:
         * I can click "Delete" to remove Matches I've been a part of.
             * So that I can remove redundant or extraneous Matches.
 ## Decks
 ### Creating Decks
 * As a logged in user, I want to be able to create decks.
-    * When I'm on the decks/new page:
+    * When I'm on the users/:userId page:
         * I can fill out the deck form and submit a new Deck.
             * So that I can track its performance through the matches it competes in.
 ### Viewing Decks
@@ -82,12 +82,12 @@
         * I can view the content of the Deck and its related performance data
 ### Updating Decks
 * As a logged in user, I want to be able to edit my decks by clicking an Edit button associated with the Deck.
-    * When I'm on the /decks/:deckId page:
+    * When I'm on the /decks/:deckId or /user/:userId or /matches/:matchId pages:
         * I can click "Edit" to make permanent changes to Decks I have posted.
             * So that I can keep my decks up to date as I change them in the physical world.
 ### Deleting Decks
 * As a logged in user, I want to be able to delete my decks by clicking a Delete button associated with the Deck.
-    * When I'm on the /decks/:deckId page:
+    * When I'm on the /decks/:deckId or /user/:userId or /matches/:matchId pages:
         * I can click "Delete" to remove the Deck I have posted.
             * So that I can remove the decks that I have deconstructed in the physical world.
 ## Cards
